@@ -1,1 +1,10 @@
-# Project Statement
+The project proposal must include the following information and be submitted on myCourses as a PDF file. Make sure that it is sent by email to the project advisor.
+
+1. Project title: You must provide a title for your project. You may change the title during the semester if needed but you will have to notify the course instructors.
+2. Group member(s): Provide a list of the group members including student numbers and email addresses for each student.
+3. Project advisor(s): Provide the name and contact information of the project advisor including affiliation. If the project is industry sponsored, make sure you also have a McGill advisor.
+4. Intellectual property: Each group should clarify the ownership of any intellectual property that may result from this project with the faculty advisor and industry partner and clearly summarize the results of this discussion. In most cases you are allowed to assign your intellectual property to the industrial partner. 
+5. Non-disclosure agreement (NDA): It is your responsibility to ensure that any necessary NDA is signed before the beginning of the project and that you can write a public report and make public presentations about your work. 
+6. Group meetings and meetings with advisor(s): Provide a preliminary plan for interactions between the group members and interactions with the project advisor. A regular meeting schedule is recommended.
+7. Project requirements: Make an initial assessment of any material, lab space, equipment, and other resources required for the project and how you plan to obtain access to these resources.
+8. Project abstract (200 words): The project abstract should cover the following key points: (a) overall goal of the project, (b) motivation for the project (why it is important/useful…) and (c) the expected outcome of the project in terms of deliverables. Note that at this stage your description may still be in general terms and will be refined throughout the semester.
