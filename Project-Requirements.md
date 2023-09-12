@@ -1,2 +1,2 @@
 # Documents
-<object data="https://github.com/YuJ-Li/Satellite_tasking_optimization/blob/main/pdf_Resources/Satellite%20Operations%20Services%20Optimizer%20Brief.pdf" type="application/pdf" width=100%></object>
+[Satellite Operations Services Optimizer Brief](pdf_Resources/Satellite Operations Services Optimizer Brief.pdf)
