@@ -16,3 +16,6 @@ A 3D visualization tool using CesiumJS. Can see where all satellites are, but al
 
 ### [Welcome - Login(satflare.com)](http://www.satflare.com/)
 Another orbit visualization tool that also offers a 2D map and Latitude and Longitude coordinates. You can just enter as guest, no need to create an account.
+
+# **<ins>Research Papers</ins>**
+### [[Cost-Effective Payload Operations Planning Software for Complex Small Spacecraft Mission Operations (usu.edu)](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=5529&context=smallsat)(https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdigitalcommons.usu.edu%2Fcgi%2Fviewcontent.cgi%3Farticle%3D5529%26context%3Dsmallsat&data=05%7C01%7Cyujin.li%40mail.mcgill.ca%7C491709025f9a426ddfbb08dbb3cf6631%7Ccd31967152e74a68afa9fcf8f89f09ea%7C0%7C0%7C638301475575723966%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=9jirDXB29lxOkEH0P3MXzoilGvapNDhj%2FPBtB3MLDBI%3D&reserved=0)]
