@@ -6,6 +6,10 @@
 # Requirements
 * [Project Requirements][project requirements]
 
+# Meetings
+## Group Meetings
+## Meeting with Advisors
+
 # Others
 * [Some Resources][some resources]
 
