@@ -12,6 +12,7 @@
 
 # Others
 * [Some Resources][some resources]
+* [Meeting Minute Template][meeting minute template]
 
 
 [home]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki
@@ -19,3 +20,4 @@
 [project requirements]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Project-Requirements
 [project statements]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Project-Statement
 [some resources]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Resources
+[meeting minute template]: 
