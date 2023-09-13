@@ -11,6 +11,12 @@ Web-Based Satellite Image Scheduling and Downlinking System
 
 ## Project advisors
 
+| Name                      |           Organization            |
+|:-------------------------:|:---------------------------------:|
+| Nathaniel Cziranka-Crooks |      Canadian Space Agency        |
+| Patrick Ivrin             |      Canadian Space Agency        |
+| XXX                       | McGill University ECE Departement |
+
 ## Intellectual property
 
 ## Non-disclosure agreement(NDA)
