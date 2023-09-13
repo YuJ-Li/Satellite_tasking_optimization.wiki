@@ -13,7 +13,7 @@
 ## Project requirements
 
 ## Project abstract
-Satellites play a pivotal role in our modern world, facilitating critical functions such as weather forecasting, telecommunication, and global navigation. As the demand for Earth observation capabilities continues to surge, the need for efficient satellite management systems becomes paramount. In response, this project aims to develop a sophisticated web-based software system tailored for scheduling and downlinking images acquired by a constellation of five identical imaging satellites.
+Satellites play a pivotal role in our modern world, facilitating critical functions such as weather forecasting, telecommunication, and global navigation. As the demand for Earth observation capabilities continues to surge, the need for efficient satellite management systems becomes paramount. In response, this project aims to develop a web-based software system tailored for scheduling and downlinking images acquired by a constellation of five identical imaging satellites.
 
 The constellation operates in a sun-synchronous low-earth orbit, and these satellites are essential for round-the-clock Earth imaging to meet the diverse needs of users worldwide. While global ground stations communicate with these satellites, there are limitations in terms of command windows and data retrieval opportunities. Additionally, essential tasks like battery calibration and orbital maneuvers must be factored in to maintain a healthy satellite constellation.
 
