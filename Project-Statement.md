@@ -15,7 +15,7 @@ Web-Based Satellite Image Scheduling and Downlinking System
 |:-------------------------:|:---------------------------------------:|:---------------------------------:|
 | Nathaniel Cziranka-Crooks | nathaniel.cziranka-crooks@asc-csa.gc.ca |        Canadian Space Agency      |
 | Patrick Ivrin             |       patrick.irvin@asc-csa.gc.ca       |        Canadian Space Agency      |
-| XXX                       |               xxxxxxx                   | McGill University ECE Departement |
+| Dennis Giannacopoulos     |    dennis.giannacopoulos@mcgill.ca      | McGill University ECE Departement |
 
 ## Intellectual property
 CSA, the collaborating entity, will not assert any proprietary rights over intellectual property generated as a result of the project's endeavors. Instead, all project-related materials shall be generously released under an open-source license, thereby ensuring unrestricted access to, and utilization of, these resources. These materials will be conveniently accessible through an open-source platform, fostering collaboration and knowledge sharing within the wider community.
