@@ -18,12 +18,18 @@ Web-Based Satellite Image Scheduling and Downlinking System
 | XXX                       |               xxxxxxx                   | McGill University ECE Departement |
 
 ## Intellectual property
+CSA, the collaborating entity, will not assert any proprietary rights over intellectual property generated as a result of the project's endeavors. Instead, all project-related materials shall be generously released under an open-source license, thereby ensuring unrestricted access to, and utilization of, these resources. These materials will be conveniently accessible through an open-source platform, fostering collaboration and knowledge sharing within the wider community.
 
 ## Non-disclosure agreement(NDA)
+An NDA (Non-Disclosure Agreement) is not deemed necessary in this context, primarily due to the absence of any proprietary information being furnished by CSA. Moreover, since all project-related content will be disseminated under an open-source framework, the typical conditions and obligations associated with an NDA would not be applicable or relevant. This approach underscores our commitment to transparency and collaborative knowledge-sharing.
 
 ## Group meetings and meetings with advisors
-
+|      Meeting title        |              advisor                    |          time                     |
+|:-------------------------:|:---------------------------------------:|:---------------------------------:|
+| CSA weekly meeting        |            Irvin Patrick                |        Thursday, 3pm. - 4pm.      |
+| advisor weekly meeting    |         Dennis Giannacopoulos           |        Friday, 10am. - 11am.      |
 ## Project requirements
+CAS strongly favors the utilization of open-source software tools to enhance software accessibility for upcoming projects, ensuring that licensing constraints do not pose any barriers. When it comes to hardware, the aim is to ensure project compatibility with a wide range of computers, given the absence of stringent performance prerequisites. Furthermore, CAS intends to maintain a manageable database size by maintaining a modest project scale. This approach is aimed at promoting inclusivity, reducing dependencies, and facilitating the smooth execution of future endeavors.
 
 ## Project abstract
 Satellites play a pivotal role in our modern world, facilitating critical functions such as weather forecasting, telecommunication, and global navigation. As the demand for Earth observation capabilities continues to surge, the need for efficient satellite management systems becomes paramount. In response, this project aims to develop a web-based software system tailored for scheduling and downlinking images acquired by a constellation of five identical imaging satellites.
