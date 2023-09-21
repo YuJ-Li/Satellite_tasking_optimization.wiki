@@ -9,6 +9,7 @@
 # Meetings
 ### Group Meetings
 ### Meeting with Advisors
+* [Meeting #1][meeting 1]
 
 # Others
 * [Some Resources][some resources]
@@ -21,3 +22,4 @@
 [project statements]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Project-Statement
 [some resources]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Resources
 [meeting minute template]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Meeting-Minutes-Tempate
+[meeting 1]:https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Meeting-%231
