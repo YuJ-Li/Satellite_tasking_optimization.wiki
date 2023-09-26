@@ -4,7 +4,7 @@
 * [Project Statements][project statements]
 
 # Requirements
-* [Project Requirements][project requirements]
+* [Softwarae Requirement Specification][project requirements]
 
 # Meetings
 ### Group Meetings
@@ -19,7 +19,7 @@
 
 [home]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki
 [project overview]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Project-Overview
-[project requirements]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Project-Requirements
+[project requirements]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Software-Requirement-Specification
 [project statements]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Project-Statement
 [some resources]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Resources
 [meeting minute template]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Meeting-Minutes-Tempate
