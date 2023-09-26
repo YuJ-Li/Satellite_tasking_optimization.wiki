@@ -4,7 +4,7 @@
 * [Project Statements][project statements]
 
 # Requirements
-* [Softwarae Requirement Specification][project requirements]
+* [Software Requirement Specification][project requirements]
 
 # Meetings
 ### Group Meetings
