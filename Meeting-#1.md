@@ -1,7 +1,7 @@
 ## Time
 Thursday, Sep 21 2023, 15:00 - 15:30
 ## In attendees
-Noshin Saiyara Chowdhury, Kaifan Zheng, Chun Li, Yujin Li
+Nathaniel Cziranka-Crooks, Patrick Ivrin, Noshin Saiyara Chowdhury, Kaifan Zheng, Chun Li, Yujin Li
 ## Decisions
 * Refine the order of development (Implementation of state model is being added)
 ## Discussions
