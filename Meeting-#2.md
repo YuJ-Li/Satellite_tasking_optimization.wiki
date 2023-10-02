@@ -1,7 +1,7 @@
 ## Time
 Thursday, Sep 28 2023, 15:00 - 15:30
 ## In attendees
-Noshin Saiyara Chowdhury, Kaifan Zheng, Chun Li, Yujin Li
+Nathaniel Cziranka-Crooks, Patrick Ivrin, Noshin Saiyara Chowdhury, Kaifan Zheng, Chun Li, Yujin Li
 ## Decisions
 * Revision required for UML Diagram due to more details are given
 ## Discussions
