@@ -78,6 +78,8 @@ The organization mandates the use of free and open-source software libraries in 
 
       4.8 The system shall allow users to view their image request history.
 
+      4.9 The system shall generate an image ID when the request is successfully scheduled, allowing users to track the lifecycle of the image.
+
 5. Schedule optimization
 
       5.1 The system shall have a scheduling algorithm capable of optimizing the allocation of the time resources on satellites and ground stations, to meet user image order requirements and maintenance activities.
