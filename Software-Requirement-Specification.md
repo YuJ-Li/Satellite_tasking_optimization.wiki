@@ -84,17 +84,22 @@ The organization mandates the use of free and open-source software libraries in 
 
       5.1 The system shall have a scheduling algorithm capable of optimizing the allocation of the time resources on satellites and ground stations, to meet user image order requirements and maintenance activities.
 
-      5.2 The algorithm should prioritize urgent or time-sensitive requests while considering overall system efficiency.
+      5.2 The algorithm shall meet the following objectives:
+      - Fulfill as many orders as possible. Note that it may not be possible to fulfill all orders.
+      - Use as few resources as possible.
+      - Equally use space-based assets.
 
-      5.3 The scheduling process should be largely automated, requiring minimal manual intervention.
+      5.3 The algorithm should prioritize urgent or time-sensitive requests while considering overall system efficiency.
 
-      5.4 The system shall consider various constraints for scheduling, including but not limited to:
+      5.4 The scheduling process should be largely automated, requiring minimal manual intervention.
+
+      5.5 The system shall consider various constraints for scheduling, including but not limited to:
       - Satellite storage capacity for images.
       - Power availability for imaging payload.
       - Ground station availability.
       - Communication windows between satellites and ground stations.
 
-      5.5 The system shall generate two types of schedules:
+      5.6 The system shall generate two types of schedules:
       - Satellite Schedule: A detailed list of actions to be executed by each satellite, including image acquisition and maintenance activities. The schedule should include upload times for command execution.
       - Ground Station Schedule: A schedule indicating when each ground station is allocated for uplinking and downlinking with specific satellites from the constellation.
 
