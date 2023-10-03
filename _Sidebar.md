@@ -5,6 +5,7 @@
 
 # Requirements
 * [Software Requirement Specification][project requirements]
+* [UML Diagram][uml diagram]
 
 # Meetings
 ### Group Meetings
@@ -21,6 +22,7 @@
 [home]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki
 [project overview]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Project-Overview
 [project requirements]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Software-Requirement-Specification
+[uml diagram]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/UML-Diagram
 [project statements]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Project-Statement
 [some resources]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Resources
 [meeting minute template]: https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Meeting-Minutes-Tempate
