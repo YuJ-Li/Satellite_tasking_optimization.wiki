@@ -1,5 +1,5 @@
 ## Project title
-Web-Based Satellite Image Scheduling and Downlinking System
+Satellite Operations Services Optimizer (SOSO)
 ## Group members
 
 | Name                      | ID        | Email                                  |                   Major & Minor                        |                 GitHub Profile                |
