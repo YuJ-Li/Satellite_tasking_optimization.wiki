@@ -1,5 +1,6 @@
 # Supporting Document
 [Satellite Operations Services Optimizer Brief](https://github.com/YuJ-Li/Satellite_tasking_optimization/blob/main/pdf_Resources/Satellite%20Operations%20Services%20Optimizer%20Brief.pdf)
+[SOSO Parameter Description](https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/blob/main/pdf_Resources/SOSO%20Paramater%20Description.pdf)
 
 # Software Requirement Specification
 
