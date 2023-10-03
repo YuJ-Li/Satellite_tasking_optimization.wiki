@@ -13,6 +13,7 @@ The goal of this application is to enhance the efficiency of scheduling maintena
 
 ### Definitions and Acronyms
 CSA: Canadian Space Agency
+SOSO: Satellite Operations Services Optimizer
 
 ## Overall Description
 
