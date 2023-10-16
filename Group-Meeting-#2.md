@@ -1,4 +1,4 @@
-Time## Time
+## Time
 Monday, Oct 2 2023, 19:00 - 20:00
 
 ## In attendees
