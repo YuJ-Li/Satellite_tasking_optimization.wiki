@@ -11,6 +11,7 @@
 ### Group Meetings
 * [Group Meeting #1][group meeting 1]
 * [Group Meeting #2][group meeting 2]
+* [Group Meeting #3][group meeting 3]
 
 ### Meeting with Advisors
 * [Meeting #1][meeting 1]
@@ -34,3 +35,4 @@
 [meeting 2]:https://github.com/YuJ-Li/Satellite_tasking_optimization/wiki/Meeting-%232
 [group meeting 2]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Group-Meeting-%232
 [meeting 3]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Meeting-%233
+[group meeting 3]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Group-Meeting-%233
