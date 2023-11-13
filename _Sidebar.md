@@ -20,6 +20,7 @@
 * [Meeting #3][meeting 3]
 * [Meeting #4][meeting 4]
 * [Meeting #5][meeting 5]
+* [Meeting #6][meeting 6]
 
 # Others
 * [Some Resources][some resources]
@@ -42,3 +43,4 @@
 [meeting 4]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Meeting-%234
 [meeting 5]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Meeting-%235
 [group meeting 4]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Group-Meeting-%234
+[meeting 6]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Meeting-%236
