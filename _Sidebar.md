@@ -7,6 +7,9 @@
 * [Software Requirement Specification][project requirements]
 * [UML Diagram][uml diagram]
 
+# Algorithms
+* [Algorithms Selection and Comparison][algorithms selection and comparison]
+
 # Meetings
 ### Group Meetings
 * [Group Meeting #1][group meeting 1]
@@ -48,3 +51,4 @@
 [meeting 6]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Meeting-%236
 [group meeting 5]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Group-Meeting-%235
 [group meeting 6]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Group-Meeting-%236
+[algorithms selection and comparison]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Algorithms-Comparison-and-Selection
