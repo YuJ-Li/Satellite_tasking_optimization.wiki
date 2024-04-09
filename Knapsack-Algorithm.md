@@ -13,4 +13,4 @@ The Knapsack Algorithm is a classic optimization problem aiming to maximize valu
 | 30                | More than 1 hour |
 | 50                | Not tested       |
 
-Since the time consumed for the knapsack algorithm grows exponentially, we believe that the time taken for 50 tasks would be unacceptable for our project. Therefore, we opted to explore alternative approaches better suited to our problem's scale and complexity.
+Since the time consumed for the knapsack algorithm grows exponentially, we believe that the time taken for 50 tasks would be unacceptable for our project.
