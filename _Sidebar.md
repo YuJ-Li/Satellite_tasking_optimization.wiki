@@ -29,6 +29,7 @@
 * [Meeting #4][meeting 4]
 * [Meeting #5][meeting 5]
 * [Meeting #6][meeting 6]
+* [Meeting #7][meeting 7]
 
 # Others
 * [Some Resources][some resources]
@@ -58,3 +59,4 @@
 [knapsack algorithm]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Knapsack-Algorithm
 [genetic algorithm]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Genetic-Algorithm
 [edf algorithm]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/EDF-Algorithm
+[meeting 7]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Meeting-%237
