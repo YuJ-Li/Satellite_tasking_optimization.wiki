@@ -30,6 +30,7 @@
 * [Meeting #5][meeting 5]
 * [Meeting #6][meeting 6]
 * [Meeting #7][meeting 7]
+* [Meeting #8][meeting 8]
 
 # Others
 * [Some Resources][some resources]
@@ -60,3 +61,4 @@
 [genetic algorithm]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Genetic-Algorithm
 [edf algorithm]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/EDF-Algorithm
 [meeting 7]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Meeting-%237
+[meeting 8]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Meeting-%238
