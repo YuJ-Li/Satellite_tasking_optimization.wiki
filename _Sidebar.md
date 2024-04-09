@@ -8,7 +8,7 @@
 * [UML Diagram][uml diagram]
 
 # Algorithms
-* [Knapsack Algorithm] [knapsack algorithm]
+* [Knapsack Algorithm][knapsack algorithm]
 * [Algorithms Selection and Comparison][algorithms selection and comparison]
 
 # Meetings
