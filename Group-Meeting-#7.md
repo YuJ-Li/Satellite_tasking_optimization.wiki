@@ -7,5 +7,5 @@ Kaifan Zheng, Chun Li, Yujin Li, Nathaniel Cziranka-Crooks
 ## Discussions
 * Progress report on Integration(Backend and Algorithm)
 
-## Question for next Meeting (with supervisor):
+## Question for next Meeting:
 * Progress report on Integration#2
