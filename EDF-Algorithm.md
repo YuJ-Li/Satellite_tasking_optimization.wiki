@@ -7,4 +7,5 @@ EDF algorithm is an abbreviation for the Earliest Deadline First Algorithm. Just
    * Does not guarantee the best solution
 
 **Experiment:**
+
 For all scenarios given by the CSA advisors, we reach an accuracy(fitting rate) of 95% and the algorithm always takes less than 2s.
