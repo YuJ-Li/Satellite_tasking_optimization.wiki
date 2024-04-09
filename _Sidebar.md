@@ -9,6 +9,7 @@
 
 # Algorithms
 * [Knapsack Algorithm][knapsack algorithm]
+* [Genetic Algorithm][genetic algorithm]
 * [Algorithms Selection and Comparison][algorithms selection and comparison]
 
 # Meetings
@@ -54,3 +55,4 @@
 [group meeting 6]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Group-Meeting-%236
 [algorithms selection and comparison]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Algorithms-Comparison-and-Selection
 [knapsack algorithm]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Knapsack-Algorithm
+[genetic algorithm]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Genetic-Algorithm
