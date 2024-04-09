@@ -8,6 +8,7 @@
 * [UML Diagram][uml diagram]
 
 # Algorithms
+* [Knapsack Algorithm] [knapsack algorithm]
 * [Algorithms Selection and Comparison][algorithms selection and comparison]
 
 # Meetings
@@ -52,3 +53,4 @@
 [group meeting 5]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Group-Meeting-%235
 [group meeting 6]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Group-Meeting-%236
 [algorithms selection and comparison]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Algorithms-Comparison-and-Selection
+[knapsack algorithm]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Knapsack-Algorithm
