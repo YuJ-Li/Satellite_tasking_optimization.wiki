@@ -10,6 +10,7 @@
 # Algorithms
 * [Knapsack Algorithm][knapsack algorithm]
 * [Genetic Algorithm][genetic algorithm]
+* [EDF Algorithm][edf algorithm]
 * [Algorithms Selection and Comparison][algorithms selection and comparison]
 
 # Meetings
@@ -56,3 +57,4 @@
 [algorithms selection and comparison]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Algorithms-Comparison-and-Selection
 [knapsack algorithm]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Knapsack-Algorithm
 [genetic algorithm]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/Genetic-Algorithm
+[edf algorithm]:https://github.com/YuJ-Li/Satellite_Operations_Services_Optimizer/wiki/EDF-Algorithm
